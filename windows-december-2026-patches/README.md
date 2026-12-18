@@ -37,5 +37,8 @@ Exit codes: `3` ALERT, `1` CHECK, `0` OK.
 
 > These lists come from public reporting. Confirm against Microsoft's Security Update Guide and edit the
 > tables at the top of the script if needed. If a result looks wrong, please open an issue.
+>
+> **Tested** on Windows Server 2025 (Windows PowerShell 5.1); SQL Server version logic tested against
+> simulated GDR/CU/out-of-support instances.
 
 **Only run on systems you are authorized to check.** MIT License, provided as-is.
