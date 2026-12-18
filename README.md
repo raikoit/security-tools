@@ -5,9 +5,12 @@ Small, read-only check scripts for vulnerabilities that matter to small and mid-
 
 Each tool has a plain-English write-up on our [Insights blog](https://raikoit.com/insights/).
 
-| Tool | What it checks | Write-up |
-|---|---|---|
-| [cisco-asa-cve-2026-131524](cisco-asa-cve-2026-131524/) | Cisco ASA / FTD remote-access VPN exposed to CVE-2026-131524 (CVSS 10.0, exploited) | [Guide](https://raikoit.com/cisco-asa-ftd-vpn-vulnerability-cve-2026-131524/) |
+| Tool | What it checks | Runs on | Write-up |
+|---|---|---|---|
+| [cisco-asa-cve-2026-131524](cisco-asa-cve-2026-131524/) | Cisco ASA / FTD remote-access VPN exposed to CVE-2026-131524 (CVSS 10.0, exploited) | Linux / macOS / WSL (nmap) | [Guide](https://raikoit.com/cisco-asa-ftd-vpn-vulnerability-cve-2026-131524/) |
+| [nemesiis-cve-2026-142748](nemesiis-cve-2026-142748/) | IIS servers: NemesIIS (CVE-2026-142748) and CVE-2026-105519 fixes, hard-coded machine keys, recently changed web files | Windows (PowerShell) | [Guide](https://raikoit.com/nemesiis-iis-vulnerability-cve-2026-142748/) |
+| [fortiweb-cve-2026-142383](fortiweb-cve-2026-142383/) | FortiWeb config backup: backdoor admin accounts from CVE-2026-142383 attacks | Any (Python 3) | [Guide](https://raikoit.com/fortiweb-vulnerability-cve-2026-142383/) |
+| [windows-december-2026-patches](windows-december-2026-patches/) | December 2026 Windows update (NetBIOS CVE-2026-125554) and SQL Server fixed builds | Windows (PowerShell) | [Guide](https://raikoit.com/windows-netbios-cve-2026-125554-sql-server-cve-2026-133381/) |
 
 ## Ground rules
 
